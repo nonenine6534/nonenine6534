@@ -1,71 +1,87 @@
-# Hi there 👋, soy Carlos Destrades
+<div align="center">
 
-### Estudiante de Ingeniería en Ciencias Informáticas · La Habana, Cuba 🇨🇺
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:6FDA44&height=200&section=header&text=Carlos%20Destrades&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Ingeniero%20en%20Ciencias%20Inform%C3%A1ticas%20%C2%B7%20UCI%20%C2%B7%20La%20Habana%2C%20Cuba&descAlignY=58&descSize=16" alt="Banner" width="100%"/>
 
-Soy estudiante de **2.º año de Ingeniería en Ciencias Informáticas** en la
-**Universidad de las Ciencias Informáticas (UCI)**, en La Habana, Cuba.
-Me apasiona el **desarrollo web** y la programación en general: construyo
-proyectos para aprender de verdad — código comentado, probado y que puedo
-explicar línea a línea.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6FDA44&center=true&vCenter=true&width=640&size=24&lines=Hello+World!+%F0%9F%91%8B;Informatics+Science+Engineer;Full-Stack+Developer;Building+maritime+safety+software;Open+to+remote+work+%F0%9F%9A%80" alt="Typing SVG"/>
 
-Busco mi primera oportunidad como **desarrollador remoto** 🚀
+</div>
 
----
+Hi there! I'm **Carlos Alejandro Villalón Destrades**, an **Informatics Science Engineer** graduated from the **Universidad de las Ciencias Informáticas (UCI)**, Havana, Cuba. I build complete software products end to end — from the database and API to the interface people actually use — and I have a special focus on **maritime and aviation safety software**: systems that read sensors, classify risk and help crews make the right decision in time.
 
-## 🛠️ Mi stack · *My stack*
+Right now I'm building **EyeSOS**, an offline ship-state monitoring system (propulsion, bow thruster, electricity, bilges, weight & stability, reef/breakwater geofences and COLREG collision advice, in Spanish), and I publish a **new tested safety project every day** in my [maritime-aviation-safety](https://github.com/nonenine6534/maritime-aviation-safety) repository.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-- **Lenguajes:** JavaScript, Python, C++, Kotlin
-- **Frontend:** React, HTML5, CSS3, Vite
-- **Backend:** FastAPI, APIs REST, SQLite
-- **Móvil:** Android con Kotlin y Jetpack Compose (MVVM)
-- **Herramientas:** Git y GitHub, VS Code, Linux (Fedora) y Windows
-- **Idiomas:** español nativo · inglés intermedio (B1+)
+📫 Reach me at: **carlosshelby950@gmail.com** · 🌐 Portfolio: **[nonenine6534.github.io/portafolio](https://nonenine6534.github.io/portafolio/)**
 
 ---
 
-## 📂 Mis proyectos · *My projects*
+## 🚢 Expertise: Maritime Safety Software & Full-Stack Development
 
-| Proyecto | Qué es | Tecnologías |
-|----------|--------|-------------|
-| [webchat](https://github.com/nonenine6534/webchat) | Chat web con respuestas simuladas, indicador de «escribiendo» y auto-scroll | React, Vite |
-| [portafolio](https://github.com/nonenine6534/portafolio) | Mi sitio personal de desarrollador, con modo oscuro | React, Vite |
-| [todo-app](https://github.com/nonenine6534/todo-app) | App de tareas con filtros y guardado en localStorage | React, Vite |
-| [notas-app](https://github.com/nonenine6534/notas-app) | App de notas con buscador en vivo y edición | React, Vite |
-| [juego-memoria](https://github.com/nonenine6534/juego-memoria) | Juego de memoria con cartas, movimientos y cronómetro | React, Vite |
-| [qvapay-clon](https://github.com/nonenine6534/qvapay-clon) | Clon de práctica de una plataforma de pagos: panel, calculadora de divisas, tarifas y registro validado (sin afiliación, datos simulados) | React, Vite |
-| [chat-aleatorio](https://github.com/nonenine6534/chat-aleatorio) | Simulación estilo Omegle: emparejamiento por intereses, perfiles ficticios, reportes y bloqueos | React, Vite |
-| [api-tareas-python](https://github.com/nonenine6534/api-tareas-python) | API REST de tareas con persistencia en SQLite, paginación, validaciones y pruebas con pytest | Python, FastAPI |
-| [algoritmos-cpp](https://github.com/nonenine6534/algoritmos-cpp) | Ordenamientos, búsquedas, estructuras de datos, grafos (BFS/DFS) y programación dinámica, con pruebas | C++17, Make, CMake |
-| [sitio-web-uci](https://github.com/nonenine6534/sitio-web-uci) | Sitio web sobre la UCI y la app Android **UCI Móvil** (Kotlin + Jetpack Compose) | HTML/CSS, Kotlin |
+- Designing **risk-classification systems** (4-level urgency with concrete reasons and recommended actions).
+- **Collision avoidance**: CPA/TCPA computation, AIS data analysis and COLREG-based manoeuvre advice.
+- Integrating open marine platforms: **Signal K, NMEA 0183/2000, AIS-catcher, SensESP (ESP32)**.
+- Building **offline-first** applications for crews and small fleets with no connectivity.
+- Full-stack web development with **React + FastAPI / Node**, real-time features and admin panels.
+- **Odoo** modules (learned at UCI, projects in progress).
 
----
+**Key tools & frameworks I work with:**
 
-## 🌱 Qué estoy aprendiendo · *Currently learning*
-
-- **React** a fondo: hooks, componentes y estado.
-- **FastAPI** y diseño de APIs REST profesionales.
-- **Patrones de diseño** y arquitectura (MVVM en Android).
-- **Inglés técnico** para trabajar con equipos internacionales.
-- Buenas prácticas: pruebas automáticas, Git y documentación clara.
+- **Python** & **FastAPI** for backends, automation and safety logic.
+- **JavaScript / TypeScript** & **React** for modern web interfaces.
+- **C++** for algorithms and performance-critical code.
+- **Kotlin** for native Android applications.
+- **SQL** (PostgreSQL / SQLite) and **Git/GitHub** in my daily workflow.
+- **Linux** as my daily driver (Ubuntu / CachyOS).
 
 ---
 
-## 📫 Contacto · *Contact*
+### 🛠️ Skills & Technologies:
 
-- 📧 Correo: [carlosshelby950@gmail.com](mailto:carlosshelby950@gmail.com)
-- 🐙 GitHub: [github.com/nonenine6534](https://github.com/nonenine6534)
+<div align="center">
 
-> *«El código que no puedo explicar, todavía no lo sé.»* — Por eso cada
-> proyecto de este perfil está comentado y pensado para aprender de él.
+<img src="https://skillicons.dev/icons?i=py,js,ts,cpp,kotlin,react,fastapi,nodejs,postgres,sqlite,git,github,linux,docker,vscode&perline=8" alt="Skills"/>
+
+</div>
+
+---
+
+### ⭐ Featured Projects:
+
+| Project | Description | Stack |
+|---|---|---|
+| 🚢 [**EyeSOS**](https://github.com/nonenine6534/maritime-aviation-safety) | Offline ship-state triage: sensors, stability, geofences, COLREG advice | Python |
+| 📅 [**Daily Safety Projects**](https://github.com/nonenine6534/maritime-aviation-safety) | One new tested maritime/aviation safety project every day | Python · JS · C++ · TS · Kotlin |
+| 🎮 **El Campismo** | Cuba life-sim web game: jobs, police, economy, real-time chat | FastAPI · React · Three.js |
+| 🌐 [**Portfolio**](https://nonenine6534.github.io/portafolio/) | My online portfolio with projects and CV | HTML · CSS · JS |
+| 📱 **UCI Móvil** | Native Android app for my university | Kotlin · Jetpack Compose |
+| 🤖 **Salet** | AI chat Android app | Kotlin |
+
+---
+
+### 📊 GitHub Stats:
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=nonenine6534&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nonenine6534&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+
+</div>
+
+---
+
+### 🔗 Connect with me:
+
+<div align="center">
+
+<a href="mailto:carlosshelby950@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://nonenine6534.github.io/portafolio/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/nonenine6534"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6FDA44,50:1f6feb,100:0d1117&height=120&section=footer" alt="Footer" width="100%"/>
+
+Carlos Destrades © 2026 · *Open to remote work worldwide* 🌍
+
+</div>
