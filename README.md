@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:6FDA44&height=200&section=header&text=Carlos%20Destrades&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Ingeniero%20en%20Ciencias%20Inform%C3%A1ticas%20%C2%B7%20UCI%20%C2%B7%20La%20Habana%2C%20Cuba&descAlignY=58&descSize=16" alt="Banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:6FDA44&height=200&section=header&text=Carlos%20Destrades&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Dev%20%7C%20React%2C%20TypeScript%2C%20Django%2C%20FastAPI%20%26%20Express.js&descAlignY=58&descSize=16" alt="Banner" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6FDA44&center=true&vCenter=true&width=640&size=24&lines=Hello+World!+%F0%9F%91%8B;Informatics+Science+Engineer;Full-Stack+Developer;Building+maritime+safety+software;Open+to+remote+work+%F0%9F%9A%80" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6FDA44&center=true&vCenter=true&width=640&size=24&lines=Hello+World!+%F0%9F%91%8B;Fullstack+Dev;Clean+Code+%26+AI+Systems;Building+Smart+Apps;Open+to+remote+work+%F0%9F%9A%80" alt="Typing SVG"/>
 
 </div>
+
+**Fullstack Dev | React, TypeScript, Django, FastAPI & Express.js | Clean Code & AI Systems | Building Smart Apps**
 
 Hi there! I'm **Carlos Alejandro Villalón Destrades**, an **Informatics Science Engineer** graduated from the **Universidad de las Ciencias Informáticas (UCI)**, Havana, Cuba. I build complete software products end to end — from the database and API to the interface people actually use — and I have a special focus on **maritime and aviation safety software**: systems that read sensors, classify risk and help crews make the right decision in time.
 
@@ -38,7 +40,7 @@ Right now I'm building **EyeSOS**, an offline ship-state monitoring system (prop
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,cpp,kotlin,react,fastapi,nodejs,postgres,sqlite,git,github,linux,docker,vscode&perline=8" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=py,js,ts,cpp,kotlin,react,django,fastapi,nodejs,express,postgres,sqlite,git,github,linux,docker,vscode&perline=8" alt="Skills"/>
 
 </div>
 
